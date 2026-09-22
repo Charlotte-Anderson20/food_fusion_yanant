@@ -1,0 +1,347 @@
+ /* Import Beautiful Fonts */
+ @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Merriweather:wght@300;400;700&display=swap');
+
+ /* General Styles */
+ body {
+     font-family: 'Poppins', sans-serif;
+     background-color: #f9f9f9;
+     color: #333;
+ }
+ 
+ * {
+     box-sizing: content-box; /* Ensures no border-box model is applied */
+ }
+ 
+ 
+ h3, h4, h5 {
+     font-family: 'Merriweather', serif;
+     font-weight: 600;
+     color: #333;
+ }
+
+/* USER PROFILE STYLES */
+.user-profile {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+    position: relative;
+}
+
+.user-profile:hover {
+    transform: scale(1.05);
+}
+
+.user-image img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-right: 15px;
+    transition: border 0.3s ease;
+    border: 2px solid transparent;
+}
+
+.user-profile:hover .user-image img {
+    border-color: #ff69b4; /* Pink border on hover */
+}
+
+ /* Profile dropdown */
+ .profile-dropdown {
+    position: absolute;
+    top: 60px;
+    right: 10px;
+    background-color: #fff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    display: none;
+    z-index: 1000;
+}
+
+.profile-dropdown a {
+    display: flex;
+    align-items: center;
+    padding: 10px 15px;
+    color: #555;
+    text-decoration: none;
+    border-bottom: 1px solid #f1f1f1;
+    transition: background-color 0.3s ease;
+    font-family: 'Poppins', sans-serif;
+}
+
+.profile-dropdown a:hover {
+    background-color: #f8f9fa;
+}
+
+.profile-dropdown a:last-child {
+    border-bottom: none;
+}
+
+.profile-dropdown a i {
+    margin-right: 10px;
+}
+
+
+
+
+/* Content Title Styling */
+.content h2 {
+    font-family: 'Montserrat', sans-serif; /* Modern sans-serif for headings */
+    font-weight: 700;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #4a2a2a; /* Soft dark brown */
+    font-size: 2rem;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1); /* Subtle shadow for elegance */
+    animation: fadeIn 1s ease-in-out; /* Animation added */
+}
+
+/* Add Recipe Card Styling */
+.add-recipe-card {
+    max-width: 600px; /* Wider form width */
+    height: auto; /* Allow height to adjust based on content */
+    margin: 20px auto; /* Reduced top/bottom spacing */
+    padding: 15px; /* Reduced padding for height reduction */
+    background-color: #fff; /* White background */
+    border-radius: 12px; /* Rounded corners */
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); /* Light shadow for depth */
+    color: #4a2a2a; /* Dark brown */
+    animation: slideIn 0.8s ease-out; /* Smooth slide-in animation */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; /* Ensure everything fits */
+}
+
+/* Input Group Styling */
+.add-recipe-card .input-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 12px; /* Increased spacing for clarity */
+    align-items: flex-start; /* Align labels and inputs on the left */
+}
+
+/* Label Styling */
+.add-recipe-card label {
+    font-size: 14px; /* Smaller label font size */
+    font-family: 'Montserrat', sans-serif; /* Modern sans-serif for labels */
+    color: #4a2a2a; /* Dark brown */
+    font-weight: 600;
+    margin-bottom: 5px; /* Slightly more spacing */
+    display: block;
+    text-align: left;
+    width: 100%;
+}
+
+/* Input Field Styling */
+.add-recipe-card input,
+.add-recipe-card select,
+.add-recipe-card textarea {
+    width: 100%; /* Full width for inputs */
+    padding: 8px 12px; /* Adjusted padding to reduce height */
+    font-size: 14px; /* Font size for better readability */
+    color: #333;
+    font-family: 'Lora', serif; /* Elegant serif for inputs */
+    border: 1px solid #d1b79d; /* Subtle beige border */
+    border-radius: 8px;
+    background-color: #fff;
+    box-sizing: border-box;
+    margin-bottom: 10px; /* Reduced margin */
+    transition: all 0.3s ease; /* Smooth transition effect */
+}
+
+/* Focus Effect Animation */
+.add-recipe-card input:focus,
+.add-recipe-card select:focus,
+.add-recipe-card textarea:focus {
+    outline: none;
+    border-color: #8c5e3c; /* Woody brown border */
+    box-shadow: 0 0 10px rgba(140, 94, 60, 0.5); /* Subtle woody glow */
+    transform: scale(1.03); /* Slightly enlarge the input */
+    transition: all 0.3s ease-in-out; /* Smooth transition for scale */
+}
+
+/* Ingredients Section */
+#ingredients-wrapper {
+    display: flex;
+    gap: 10px; /* More space between items */
+    margin-bottom: 10px;
+    justify-content: flex-start;
+}
+
+#ingredients-wrapper input {
+    width: 60%; /* Slightly smaller width */
+    padding: 8px; /* Added padding */
+}
+
+#add-ingredient-btn {
+    background-color: #8c5e3c; /* Woody brown */
+    color: white;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+    height: 35px;
+}
+
+#add-ingredient-btn:hover {
+    background-color: #5a3b23; /* Darker woody shade */
+}
+
+/* Save Button Styling */
+.save-btn {
+    background-color: #8c5e3c; /* Woody brown */
+    color: white;
+    padding: 10px 18px; /* Reduced padding */
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+    width: 100%; /* Full width for better alignment */
+    margin: 10px auto; /* Center horizontally */
+    display: block;
+}
+
+.save-btn:hover {
+    background-color: #5a3b23; /* Darker woody shade */
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes slideIn {
+    from {
+        transform: translateY(20px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .add-recipe-card .input-group {
+        flex-direction: column;
+    }
+
+    .add-recipe-card label,
+    .add-recipe-card input,
+    .add-recipe-card select,
+    .add-recipe-card textarea {
+        width: 100%;
+    }
+
+    #add-ingredient-btn {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .add-recipe-card label,
+    .add-recipe-card input,
+    .add-recipe-card select,
+    .add-recipe-card textarea {
+        font-size: 12px;
+        padding: 8px;
+    }
+
+    #add-ingredient-btn {
+        font-size: 13px;
+        padding: 7px 10px;
+    }
+
+    .save-btn {
+        font-size: 13px;
+        padding: 8px 15px;
+    }
+}
+
+/* Style for the media icon container */
+.media-icon {
+    display: flex;
+    gap: 12px; /* Reduced gap between icons */
+    justify-content: center;
+    align-items: center;
+}
+
+/* General style for each social media link */
+.social-icon {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px; /* Smaller width and height for a more subtle design */
+    height: 40px;
+    border-radius: 50%; /* Make the icons round */
+    background-color: #ccc; /* Default background */
+    transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease; /* Faster transitions */
+    text-decoration: none;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+}
+
+/* Hover effect */
+.social-icon:hover {
+    transform: translateY(-2px); /* Smaller lift effect */
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15); /* Slightly stronger shadow on hover */
+}
+
+/* Facebook Icon */
+.facebook {
+    background-color: #3b5998; /* Facebook blue */
+}
+
+.facebook:hover {
+    background-color: #3b5998cc; /* Slightly lighter blue */
+}
+
+/* Twitter Icon */
+.twitter {
+    background-color: #1da1f2; /* Twitter blue */
+}
+
+.twitter:hover {
+    background-color: #1da1f2cc; /* Slightly lighter blue */
+}
+
+/* Instagram Icon */
+.instagram {
+    background-color: #e4405f; /* Instagram pink */
+}
+
+.instagram:hover {
+    background-color: #e4405fcc; /* Slightly lighter pink */
+}
+
+/* YouTube Icon */
+.youtube {
+    background-color: #ff0000; /* YouTube red */
+}
+
+.youtube:hover {
+    background-color: #ff0000cc; /* Slightly lighter red */
+}
+
+/* Icon color */
+.social-icon i {
+    color: white; /* White icon color */
+    font-size: 20px; /* Smaller icon size */
+}
+
+/* Optional: Slightly larger icon on hover */
+.social-icon:hover i {
+    font-size: 22px; /* Subtle increase in icon size on hover */
+}

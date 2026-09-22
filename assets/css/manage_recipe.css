@@ -1,0 +1,477 @@
+/* Import Beautiful Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Merriweather:wght@300;400;700&display=swap');
+
+/* General Styles */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f9f9f9;
+    color: #333;
+}
+
+
+/* Sidebar Styling */
+.sidebar {
+   position: fixed;
+   top: 0;
+   left: 0;
+   width: 250px;
+   height: 100%;
+   background-color: #F5F5F5; /* Woody light tone */
+   box-shadow: 4px 0 15px rgba(0, 0, 0, 0.1);
+   z-index: 1000;
+   padding: 20px;
+   border-right: 3px solid #D0C8B2; /* Woody border */
+   transition: all 0.3s ease;
+}
+
+.sidebar-header h3 {
+   color: #8E6E53; /* Woody header color */
+   font-size: 1.5rem;
+   text-align: center;
+   font-weight: bold;
+   letter-spacing: 1px;
+}
+
+/* Sidebar Links */
+.menu {
+   list-style: none;
+   padding: 0;
+   margin: 0;
+}
+
+.menu li {
+   margin-bottom: 15px;
+}
+
+.menu li a {
+   text-decoration: none;
+   font-size: 16px;
+   color: #241f01; /* Light off-white for contrast */
+   display: flex;
+   align-items: center;
+   padding: 10px 15px;
+   border-radius: 5px;
+   transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.menu li a:hover {
+   background-color: #6b4f31; /* Darker brown on hover */
+   color: #fff;
+}
+
+.menu li a i {
+   margin-right: 10px;
+   font-size: 20px;
+}
+
+
+/* Toggle Button */
+.sidebar-toggle {
+   display: none;
+   background-color: transparent;
+   border: none;
+   font-size: 30px;
+}
+
+/* Responsive Sidebar */
+@media (max-width: 992px) {
+   .sidebar {
+       position: absolute;
+       width: 100%;
+       display: none;
+   }
+
+   .sidebar-toggle {
+       display: block;
+       position: absolute;
+       top: 10px;
+       left: 10px;
+   }
+   
+   .sidebar.show {
+       display: block;
+   }
+
+   .sidebar-header h3 {
+       font-size: 1.5rem;
+   }
+   
+   .sidebar .menu li {
+       padding: 10px 20px;
+   }
+}
+
+/* Main Content Styling */
+.dashboard-content {
+   margin-left: 270px;
+   padding: 20px;
+   transition: margin-left 0.3s ease;
+}
+
+@media (max-width: 992px) {
+   .dashboard-content {
+       margin-left: 0;
+   }
+}
+
+
+* {
+    box-sizing: content-box; /* Ensures no border-box model is applied */
+}
+
+
+h3, h4, h5 {
+    font-family: 'Merriweather', serif;
+    font-weight: 600;
+    color: #333;
+}
+
+/* USER PROFILE STYLES */
+.user-profile {
+   display: flex;
+   align-items: center;
+   cursor: pointer;
+   transition: transform 0.3s ease;
+   position: relative;
+}
+
+.user-profile:hover {
+   transform: scale(1.05);
+}
+
+.user-image img {
+   width: 50px;
+   height: 50px;
+   border-radius: 50%;
+   object-fit: cover;
+   margin-right: 15px;
+   transition: border 0.3s ease;
+   border: 2px solid transparent;
+}
+
+.user-profile:hover .user-image img {
+   border-color: #ff69b4; /* Pink border on hover */
+}
+
+/* Profile dropdown */
+.profile-dropdown {
+   position: absolute;
+   top: 60px;
+   right: 10px;
+   background-color: #fff;
+   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+   border-radius: 8px;
+   display: none;
+   z-index: 1000;
+}
+
+.profile-dropdown a {
+   display: flex;
+   align-items: center;
+   padding: 10px 15px;
+   color: #555;
+   text-decoration: none;
+   border-bottom: 1px solid #f1f1f1;
+   transition: background-color 0.3s ease;
+   font-family: 'Poppins', sans-serif;
+}
+
+.profile-dropdown a:hover {
+   background-color: #f8f9fa;
+}
+
+.profile-dropdown a:last-child {
+   border-bottom: none;
+}
+
+.profile-dropdown a i {
+   margin-right: 10px;
+}
+
+
+/* Content Container */
+.content {
+    padding: 20px;
+    margin: 0 auto;
+    max-width: 1200px;
+}
+
+.content-title {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #333333; /* Darker shade for title */
+    margin-bottom: 20px;
+}
+
+/* Recipe Grid */
+.recipe-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); /* Auto-responsive grid */
+    gap: 20px;
+}
+
+.recipe-card {
+    background-color: #ffffff; /* Light background */
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease-in-out;
+}
+
+.recipe-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2); /* Hover effect for card */
+}
+
+.recipe-header {
+    padding: 15px;
+    background-color: #fcd9bd; /* Slight grey background for header */
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+}
+
+.recipe-header h3 {
+    margin: 0;
+    color: #333333;
+    font-size: 1.25rem;
+}
+
+.recipe-body {
+    padding: 20px;
+    font-size: 0.95rem;
+    color: #666666;
+}
+
+.recipe-body p {
+    margin-bottom: 10px;
+}
+
+.ingredients-list {
+    color: #888888;
+}
+
+.toggle-btn {
+    color: #007bff;
+    text-decoration: none;
+    font-size: 0.85rem;
+}
+
+.full-ingredients.hidden {
+    display: none;
+}
+
+.recipe-actions {
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    background-color: #ffffff;
+    border-bottom-left-radius: 8px;
+    border-bottom-right-radius: 8px;
+}
+
+.edit-btn,
+.delete-btn {
+    font-size: 0.85rem;
+    padding: 8px 12px;
+    transition: background-color 0.3s ease;
+}
+
+.edit-btn:hover {
+    background-color: #007bff;
+    color: #ffffff;
+}
+
+.delete-btn:hover {
+    background-color: #dc3545;
+    color: #ffffff;
+}
+
+  /* Overlay Background for the Modal */
+  .modal-overlay {
+    display: none; /* Initially hidden */
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7); /* Dark background with opacity */
+    z-index: 10000;
+    justify-content: center;
+    align-items: center;
+    animation: fadeIn 0.3s ease-in-out; /* Fade-in animation */
+}
+
+/* Modal Content Box */
+.modal-content {
+    background: #fff;
+    padding: 25px;
+    border-radius: 8px;
+    max-width: 400px;
+    width: 90%;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.0);
+    animation: slideUp 0.3s ease-out; /* Slide-up effect */
+}
+
+/* Modal Header */
+.modal-header {
+    font-size: 1.5em;
+    color: #fdf7f7;
+    margin-bottom: 10px;
+}
+
+/* Modal Text */
+.modal-text {
+    font-size: 1em;
+    color: #ffffff;
+    margin-bottom: 20px;
+}
+
+/* Buttons Container */
+.modal-buttons {
+    display: flex;
+    justify-content: space-around;
+    gap: 10px;
+}
+
+/* Common Button Styles */
+.modal-btn {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    width: 48%;
+}
+
+/* Cancel Button Style */
+.cancel-btn {
+    background-color: #030303;
+    color: white;
+}
+
+.cancel-btn:hover {
+    background-color: #1d1f20;
+    transform: scale(1.05); /* Slight hover effect */
+}
+
+/* Confirm Button Style */
+.confirm-btn {
+    background-color: #dc3545;
+    color: white;
+}
+
+.confirm-btn:hover {
+    background-color: #c82333;
+    transform: scale(1.05); /* Slight hover effect */
+}
+
+/* Animation for Fade-in */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+/* Animation for Slide-up */
+@keyframes slideUp {
+    from {
+        transform: translateY(20px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* Icon Styling */
+.bi {
+    font-size: 1.2rem; /* Adjust icon size */
+    margin-right: 8px; /* Space between icon and text */
+    color: #6c757d; /* Set color to a soft gray */
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.bi:hover {
+    color: #d63384; /* Change icon color on hover */
+    transform: scale(1.1); /* Slightly enlarge the icon */
+}
+
+/* Style for the media icon container */
+.media-icon {
+    display: flex;
+    gap: 12px; /* Reduced gap between icons */
+    justify-content: center;
+    align-items: center;
+}
+
+/* General style for each social media link */
+.social-icon {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px; /* Smaller width and height for a more subtle design */
+    height: 40px;
+    border-radius: 50%; /* Make the icons round */
+    background-color: #ccc; /* Default background */
+    transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease; /* Faster transitions */
+    text-decoration: none;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+}
+
+/* Hover effect */
+.social-icon:hover {
+    transform: translateY(-2px); /* Smaller lift effect */
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15); /* Slightly stronger shadow on hover */
+}
+
+/* Facebook Icon */
+.facebook {
+    background-color: #3b5998; /* Facebook blue */
+}
+
+.facebook:hover {
+    background-color: #3b5998cc; /* Slightly lighter blue */
+}
+
+/* Twitter Icon */
+.twitter {
+    background-color: #1da1f2; /* Twitter blue */
+}
+
+.twitter:hover {
+    background-color: #1da1f2cc; /* Slightly lighter blue */
+}
+
+/* Instagram Icon */
+.instagram {
+    background-color: #e4405f; /* Instagram pink */
+}
+
+.instagram:hover {
+    background-color: #e4405fcc; /* Slightly lighter pink */
+}
+
+/* YouTube Icon */
+.youtube {
+    background-color: #ff0000; /* YouTube red */
+}
+
+.youtube:hover {
+    background-color: #ff0000cc; /* Slightly lighter red */
+}
+
+/* Icon color */
+.social-icon i {
+    color: white; /* White icon color */
+    font-size: 20px; /* Smaller icon size */
+}
+
+/* Optional: Slightly larger icon on hover */
+.social-icon:hover i {
+    font-size: 22px; /* Subtle increase in icon size on hover */
+}

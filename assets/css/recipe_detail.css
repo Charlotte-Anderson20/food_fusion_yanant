@@ -1,0 +1,931 @@
+/* General Body and Navbar Style */
+body {
+    font-family: 'Poppins', sans-serif; /* Clean, modern font for body */
+    background-color: #ffffff; /* Soft off-white background for the page */
+    margin: 0;
+    padding: 0;
+}
+
+/* Add a calm accent font for titles, headers, and larger text */
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', serif; /* Elegant serif font for headings */
+    font-weight: 700;
+    color: #4E3629; /* Dark brown color for headers */
+}
+
+h1, h2, h3 {
+    letter-spacing: 1px; /* Slight spacing for clarity in larger headings */
+}
+
+/* Add space for paragraphs */
+p {
+    line-height: 1.6;
+    font-size: 1rem;
+    font-family: 'Poppins', sans-serif;
+    color: #4E3629; /* Soft dark color for text */
+}
+
+/* A subtle underline for links */
+a {
+    text-decoration: none;
+    color: #4E3629;
+    font-weight: 500;
+}
+
+a:hover {
+    text-decoration: underline;
+    color: #8A7F5D; /* Lighter brown on hover */
+}
+
+
+/* Recipe Details Section */
+#recipe-details {
+    /* background: linear-gradient(135deg, #fff5f8, #fbe7f5); */
+    border-radius: 15px;
+    padding: 2rem;
+    box-sizing: border-box;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+.recipe-title {
+    font-size: 2.5rem;
+    color: #6d4c41; /* Woody tone for title */
+    font-weight: bold;
+    margin-bottom: 1rem;
+    text-align: center;
+    animation: fadeIn 1s ease-in-out 0.7s;
+}
+
+.recipe-info {
+    margin-bottom: 1.5rem;
+}
+
+.recipe-image {
+    width: 100%;
+    height: 250px; /* Adjusted size */
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1); /* Subtle shadow effect */
+}
+
+/* Recipe Info Badge (Cuisine, Difficulty, Dietary) */
+.recipe-info .badge {
+    font-size: 1rem;
+    margin-right: 10px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    padding: 8px 15px;
+    border-radius: 25px;
+    /* background-color: #3e2723; Dark brown badge background */
+    color: #fff;
+}
+
+/* Hover effect for the badges */
+.recipe-info .badge:hover {
+    transform: translateY(-3px);
+    background-color: #6d4c41; /* Slightly lighter brown on hover */
+}
+
+/* Button Custom Styling */
+.btn-custom {
+    background-color: #6d4c41; /* Dark brown button */
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.btn-custom:hover {
+    background-color: #ffcc80; /* Lighter wood tone on hover */
+    transform: scale(1.05);
+}
+
+/* Ingredients and Instructions */
+.ingredients-list, .instructions-list {
+    font-size: 1.1rem;
+    color: #5d4037; /* Medium brown for ingredients */
+    line-height: 1.6;
+}
+
+.ingredients-list li, .instructions-list li {
+    margin-bottom: 10px;
+}
+
+/* Social Actions */
+.btn-light {
+    color: #3e2723;
+    border: none;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.btn-light:hover {
+    background-color: #ffcc80;
+    color: #fff;
+    transform: scale(1.1);
+}
+
+/* Recipe Page Layout */
+.recipe-page {
+    font-family: 'Arial', sans-serif;
+    /* background-color: #f4f1e1; Light wood theme */
+    padding: 20px 0;
+}
+
+/* Recipe Header */
+.recipe-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.recipe-title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #6d4c41; /* Woody tone for title */
+    margin-bottom: 10px;
+}
+
+.recipe-description {
+    font-size: 1.2rem;
+    color: #6d4c41; /* Woody description text */
+}
+
+/* General Styling */
+.section-title {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #3e2723; /* Dark brown for section title */
+}
+
+.ingredients-section ul {
+    padding: 0;
+    list-style-type: none;
+}
+
+.ingredient-item {
+    font-size: 1rem;
+    color: #5d4037; /* Medium brown for ingredients */
+    padding: 10px 0;
+    transition: transform 0.3s ease, color 0.3s ease;
+    cursor: pointer;
+}
+
+/* Hover effect with pink baby color */
+.ingredient-item:hover {
+    transform: translateX(8px); /* Slight movement to the right */
+    color: #f8bbd0; /* Soft baby pink color on hover */
+}
+
+.instructions-details-container {
+    padding: 1rem;
+}
+
+.step-title {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #6d4c41; /* Woody step title */
+}
+
+.instruction-description {
+    font-size: 1rem;
+    color: #5d4037; /* Medium brown for instructions */
+}
+
+.instruction-step img {
+    border-radius: 8px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Button and Links Hover Animation */
+.btn-custom:active, .nav-link:active {
+    transform: scale(0.98);
+}
+
+/* Rating Form Styling */
+.rating-form {
+    background-color: #fff;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    max-width: 500px;
+    margin: 20px auto;
+    text-align: center;
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.rating-form:hover {
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.2);
+    transform: translateY(-5px);
+}
+
+.rating-title {
+    font-size: 1.8rem;
+    color: #6d4c41; /* Woody rating title */
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.star-rating {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+    gap: 10px;
+}
+
+.star-rating .star {
+    font-size: 2rem;
+    color: #ddd;
+    transition: color 0.3s ease, transform 0.2s ease;
+    cursor: pointer;
+}
+
+.star-rating .star:hover,
+.star-rating .star.active {
+    color: #6d4c41; /* Woody color for active stars */
+    transform: scale(1.2);
+}
+
+.rating-input {
+    width: 100%;
+    padding: 10px;
+    font-size: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    transition: border-color 0.3s ease;
+}
+
+.rating-input:focus {
+    border-color: #6d4c41;
+    outline: none;
+}
+
+.submit-btn {
+    background-color: #6d4c41;
+    color: #fff;
+    font-size: 1rem;
+    font-weight: bold;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.submit-btn:hover {
+    background-color: #ffcc80;
+    transform: scale(1.05);
+}
+
+.comment {
+    border: 1px solid #ddd;
+    padding: 10px;
+    margin-bottom: 15px;
+    background-color: #f9f9f9;
+    border-radius: 5px;
+}
+
+.comment p {
+    margin: 0;
+    padding: 5px 0;
+}
+
+.comment strong {
+    color: #007bff;
+}
+
+.rating-avatar img {
+    object-fit: cover;
+}
+
+.rating-item {
+    padding: 15px 0;
+}
+
+/* Button style */
+.action-buttons {
+    margin-bottom: 20px;
+}
+
+.action-buttons .btn {
+    margin-bottom: 15px;
+}
+
+.recipe-image {
+    max-height: 300px;
+    height: auto;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+/* Related Recipes Section */
+.related-recipes {
+    margin-top: 40px;
+    padding: 20px;
+    
+}
+
+.related-recipes h4 {
+    font-size: 1.8rem;
+    color: #6d4c41;
+    margin-bottom: 20px;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.related-recipes-list {
+    display: flex;
+    justify-content: space-between; /* Distribute cards evenly in the row */
+    gap: 20px; /* Space between cards */
+    flex-wrap: wrap; /* Wrap cards to the next line if needed */
+}
+
+.related-recipes .card {
+    flex: 1 1 calc(33.33% - 20px); /* Responsive card width: 3 cards per row */
+    max-width: 300px; /* Limit max card width */
+    background-color: #fff;
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.related-recipes .card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+.related-recipes .card-image {
+    width: 100%;
+    height: 180px; /* Set a consistent height */
+    overflow: hidden;
+}
+
+.related-recipes .card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Ensure the image covers the area without distortion */
+    transition: transform 0.3s ease;
+}
+
+.related-recipes .card-image img:hover {
+    transform: scale(1.1);
+}
+
+.related-recipes .card-body {
+    padding: 15px;
+    text-align: center;
+}
+
+.related-recipes .card-body h5 {
+    font-size: 1.2rem;
+    color: #6d4c41;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.related-recipes .card-body .btn-primary {
+    background-color: #6d4c41;
+    color: #fff;
+    padding: 8px 16px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.related-recipes .card-body .btn-primary:hover {
+    background-color: #181715;
+    transform: scale(1.05);
+}
+
+@media (max-width: 768px) {
+    .related-recipes .card {
+        flex: 1 1 calc(50% - 20px); /* 2 cards per row for smaller screens */
+    }
+}
+
+@media (max-width: 576px) {
+    .related-recipes .card {
+        flex: 1 1 100%; /* 1 card per row for mobile */
+    }
+}
+
+
+.alert-success {
+    background-color: #d4edda !important; /* Slightly brighter green */
+    color: #155724 !important; /* Darker text for better contrast */
+    border: 2px solid #28a745 !important; /* Add a border */
+    box-shadow: 0px 4px 10px rgba(0, 128, 0, 0.3); /* Add shadow */
+}
+
+.alert-warning {
+    background-color: #fff3cd !important; /* Brighter yellow */
+    color: #856404 !important; /* Darker text */
+    border: 2px solid #ffc107 !important;
+    box-shadow: 0px 4px 10px rgba(255, 165, 0, 0.3); /* Add shadow */
+}
+
+.alert {
+    position: sticky;
+    top: 0;
+    z-index: 1050; /* Ensure it stays above other content */
+}
+
+.rating-form {
+    background-color: #f8f9fa; /* Light background */
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.alert-success {
+    background-color: #d4edda !important; /* Bright green for success */
+    color: #155724 !important;
+    border: 2px solid #28a745 !important;
+    box-shadow: 0px 4px 10px rgba(0, 128, 0, 0.3); /* Add shadow */
+}
+
+.alert-warning {
+    background-color: #fff3cd !important; /* Bright yellow for warning */
+    color: #856404 !important;
+    border: 2px solid #ffc107 !important;
+    box-shadow: 0px 4px 10px rgba(255, 165, 0, 0.3); /* Add shadow */
+}
+
+
+/* Custom Styling for Share Recipe Modal */
+#shareRecipeModal .modal-dialog {
+    max-width: 500px;
+    margin: 1.75rem auto;
+    }
+    
+    #shareRecipeModal .modal-content {
+    border-radius: 1rem;
+    background-color: #fff;
+    border: none;
+    padding: 20px;
+    }
+    
+    #shareRecipeModal .modal-header {
+    border-bottom: none;
+    text-align: center;
+    padding-bottom: 15px;
+    }
+    
+    #shareRecipeModal .modal-title {
+    font-size: 1.75rem;
+    font-weight: bold;
+    color: #f47c96; /* Calm pink color */
+    }
+    
+    #shareRecipeModal .modal-body {
+    padding-top: 10px;
+    }
+    
+    #shareRecipeModal .btn {
+    font-size: 1rem;
+    border-radius: 50px;
+    font-weight: 600;
+    }
+    
+    #shareRecipeModal .btn-facebook {
+    background-color: #3b5998;
+    color: white;
+    transition: all 0.3s ease;
+    }
+    
+    #shareRecipeModal .btn-facebook:hover {
+    background-color: #2d4373;
+    }
+    
+    #shareRecipeModal .btn-twitter {
+    background-color: #1DA1F2;
+    color: white;
+    transition: all 0.3s ease;
+    }
+    
+    #shareRecipeModal .btn-twitter:hover {
+    background-color: #0d85c1;
+    }
+    
+    #shareRecipeModal .btn-email {
+    background-color: #e91e63;
+    color: white;
+    transition: all 0.3s ease;
+    }
+    
+    #shareRecipeModal .btn-email:hover {
+    background-color: #d81b60;
+    }
+    
+    #shareRecipeModal i {
+    font-size: 1.25rem;
+    }
+    
+    /* Responsive Styling */
+    @media (max-width: 767px) {
+    #shareRecipeModal .modal-dialog {
+    margin-top: 3rem;
+    }
+    }
+    
+/* Share Recipe Button */
+.btn-share-recipe {
+    background-color: #7fffb6;
+    color: white;
+    border-radius: 50px;
+    font-weight: 600;
+    padding: 10px 20px;
+    transition: background-color 0.3s ease;
+    margin-bottom: 30px;
+}
+.btn-share-recipe:hover {
+    background-color: #4ff9ff;
+}
+
+.modal-backdrop {
+    z-index: 1040 !important; /* Ensures the backdrop is below the modal */
+}
+
+.modal {
+    z-index: 1050 !important; /* Ensures the modal appears above the backdrop */
+}
+
+/* Wrapper to align rating and share buttons horizontally */
+.recipe-actions {
+    display: flex;
+    gap: 15px; /* Adds space between the buttons */
+    justify-content: center;
+    align-items: center;
+}
+
+/* Share Recipe Button */
+.btn-share-recipe {
+    background-color: #7fc3ff;
+    color: white;
+    border-radius: 50px;
+    font-weight: 600;
+    padding: 10px 20px;
+    transition: background-color 0.3s ease;
+    margin-top: 30px;
+}
+
+.btn-share-recipe:hover {
+    background-color: #4ff3ff;
+}
+
+.btn-share-recipe i {
+    font-size: 1.2rem; /* Adjust the size of the icon */
+    margin-right: 8px; /* Adds space between the icon and the text */
+}
+
+/* General Body and Navbar Style */
+@media (max-width: 991px) {
+    /* Adjust Navbar for smaller screens */
+    .navbar .navbar-brand {
+        font-size: 1.5rem; /* Smaller font size for brand */
+    }
+
+    .navbar .navbar-brand img {
+        width: 70px;
+        height: 60px;
+    }
+
+    .navbar .nav-link {
+        font-size: 0.9rem;
+    }
+
+    .navbar .navbar-toggler-icon {
+        font-size: 1.5rem;
+    }
+
+    /* Adjust Recipe Details */
+    #recipe-details {
+        padding: 1rem;
+    }
+
+    .recipe-title {
+        font-size: 2rem; /* Adjust title size */
+        margin-bottom: 0.8rem;
+    }
+
+    .recipe-image {
+        height: 200px; /* Smaller image size */
+    }
+
+    .recipe-info {
+        font-size: 0.9rem;
+    }
+
+    .btn-custom {
+        font-size: 0.9rem;
+        padding: 8px 18px;
+    }
+
+    .ingredients-list, .instructions-list {
+        font-size: 1rem;
+    }
+
+    /* Rating Form */
+    .rating-form {
+        width: 100%;
+        padding: 15px;
+    }
+
+    .star-rating .star {
+        font-size: 1.5rem; /* Smaller stars */
+    }
+
+    /* Recipe Page Layout */
+    .recipe-page {
+        padding: 10px;
+    }
+
+    .recipe-title {
+        font-size: 2rem;
+    }
+
+    .recipe-description {
+        font-size: 1rem;
+    }
+
+    .ingredients-section ul {
+        padding-left: 0;
+    }
+
+    .list-group-item {
+        font-size: 0.9rem;
+    }
+
+    /* Related Recipes */
+    .related-recipes {
+        margin-top: 20px;
+    }
+
+    .related-recipes h4 {
+        font-size: 1.3rem;
+    }
+
+    .related-recipes-list {
+        flex-direction: column;
+    }
+
+    .related-recipes .card {
+        box-shadow: none;
+    }
+
+    .related-recipes .card-image {
+        height: 160px;
+    }
+
+    .related-recipes .card-body h5 {
+        font-size: 1rem;
+    }
+}
+
+/* For small screens (mobile-first design) */
+@media (max-width: 576px) {
+    /* Navbar */
+    .navbar .navbar-brand {
+        font-size: 1.2rem;
+    }
+
+    .navbar .navbar-nav {
+        margin-top: 15px;
+    }
+
+    .navbar .nav-link {
+        font-size: 0.8rem;
+    }
+
+    .navbar-toggler-icon {
+        font-size: 1.2rem;
+    }
+
+    /* Recipe Details */
+    #recipe-details {
+        padding: 1rem;
+    }
+
+    .recipe-title {
+        font-size: 1.8rem; /* Adjust title size */
+        margin-bottom: 0.6rem;
+    }
+
+    .recipe-image {
+        height: 180px; /* Smaller image size */
+    }
+
+    .btn-custom {
+        font-size: 0.85rem;
+        padding: 6px 16px;
+    }
+
+    .ingredients-list, .instructions-list {
+        font-size: 0.9rem;
+    }
+
+    /* Rating Form */
+    .rating-form {
+        padding: 15px;
+    }
+
+    /* Recipe Page Layout */
+    .recipe-title {
+        font-size: 1.8rem;
+    }
+
+    .recipe-description {
+        font-size: 1rem;
+    }
+
+    .ingredients-section ul {
+        padding-left: 0;
+    }
+
+    .list-group-item {
+        font-size: 0.8rem;
+    }
+
+    /* Related Recipes */
+    .related-recipes h4 {
+        font-size: 1.2rem;
+    }
+
+    .related-recipes .card {
+        box-shadow: none;
+    }
+
+    .related-recipes .card-body h5 {
+        font-size: 0.9rem;
+    }
+
+    /* Adjust Buttons */
+    .btn-custom, .btn-light {
+        font-size: 0.85rem;
+    }
+}
+
+.notification-icon {
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.notification-icon .badge {
+    font-size: 0.75rem;
+    padding: 3px 6px;
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    color: #fff;
+    background-color: #ff0000;
+    border-radius: 50%;
+    box-shadow: 0 0 6px rgba(0, 0, 0, 0.2);
+}
+
+.user-profile {
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+}
+
+.user-image img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* Overall rating style */
+.rating {
+    font-family: 'Playfair Display', serif; /* Elegant serif font for the main text */
+    font-size: 1.3rem;
+    color: #333; /* Subtle dark color for text */
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Rating label style */
+.rating span {
+    font-family: 'Lora', serif; /* Elegant serif font for the label */
+    font-weight: 700; /* Slightly bolder for the label */
+    color: #444; /* Slightly darker color for label */
+    letter-spacing: 0.5px;
+    font-style: italic; /* Apply italic style to the rating label */
+}
+
+/* Stars style */
+.rating i {
+    font-family: 'Font Awesome 5 Free', sans-serif; /* Clean sans-serif font for stars */
+    font-size: 1.7rem;
+    color: #d3d3d3; /* Light gray for unfilled stars */
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+/* Filled stars color */
+.rating i.text-warning {
+    color: #ff8a00; /* Elegant gold for filled stars */
+}
+
+/* Hover effect for stars */
+.rating i:hover {
+    transform: scale(1.3); /* Larger effect on hover */
+    color: #ffcb5e; /* Bright gold color when hovered */
+}
+
+/* Rating value styling */
+.rating .ms-2 {
+    font-family: 'Lora', serif; /* Elegant serif font for the rating value */
+    font-size: 1.2rem;
+    font-weight: 500;
+    color: #777; /* Soft gray color for the rating number */
+}
+
+/* Sorted By Section */
+#sort-comments {
+    width: 200px; /* Make the dropdown look elegant and consistent */
+    border-radius: 25px;
+    padding: 10px;
+    font-size: 16px;
+    font-weight: 500;
+    border: 1px solid #dcdcdc;
+    transition: all 0.3s ease;
+}
+
+#sort-comments:focus {
+    outline: none;
+    border-color: #ff8da8; /* Soft pink color for focus */
+}
+
+#sort-comments option {
+    font-size: 16px;
+}
+
+/* Label Styling */
+#sort-comments + .form-label {
+    font-weight: 600;
+    font-size: 18px;
+    color: #5a5a5a;
+}
+
+/* See More / See Less Button Styling */
+#see-more-btn {
+    padding: 8px 20px;
+    font-size: 16px;
+    font-weight: 500;
+    background-color: transparent;
+    border: 2px solid #ff8da8;
+    color: #ff8da8;
+    border-radius: 25px;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+}
+
+#see-more-btn:hover {
+    background-color: #ff8da8;
+    color: white;
+    border-color: #ff8da8;
+    cursor: pointer;
+}
+
+#see-more-btn:focus {
+    outline: none;
+    box-shadow: 0 0 5px rgba(255, 141, 168, 0.8);
+}
+
+/* For the button when comments are fully loaded */
+#see-more-btn:disabled {
+    background-color: #dcdcdc;
+    color: #aaa;
+    border: 2px solid #dcdcdc;
+    cursor: not-allowed;
+}
+
+#see-more-btn:disabled:hover {
+    background-color: #dcdcdc;
+    color: #aaa;
+    border: 2px solid #dcdcdc;
+}
+
+/* Responsive design for mobile */
+@media (max-width: 768px) {
+    #sort-comments {
+        width: 150px;
+    }
+
+    #sort-comments + .form-label {
+        font-size: 16px;
+    }
+
+    #see-more-btn {
+        font-size: 14px;
+        padding: 6px 15px;
+    }
+}

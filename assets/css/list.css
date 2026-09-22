@@ -1,0 +1,132 @@
+/* Reset some default styles */
+body, h2, table {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f8f7fc; /* Soft off-white background for calmness */
+    color: #333;
+    overflow-x: hidden; /* Prevent horizontal scroll */
+}
+
+/* Container Styling */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Heading */
+h2 {
+    color: #ff80a0; /* Soft pink for headings */
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 30px;
+    text-shadow: 2px 2px 4px rgba(255, 128, 160, 0.4);
+}
+
+/* Table Styling */
+.table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    margin-top: 20px;
+    background-color: #fff;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.table thead {
+    background-color: #ff80a0; /* Calm pink for table header */
+    color: white;
+}
+
+.table th, .table td {
+    padding: 16px 20px;
+    text-align: left;
+    border: none;
+    transition: background-color 0.3s ease;
+}
+
+.table th {
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.table tbody tr {
+    transition: background-color 0.3s ease;
+}
+
+.table tbody tr:hover {
+    background-color: #ffe4e6; /* Subtle pink highlight on hover */
+}
+
+.table tbody tr:nth-child(even) {
+    background-color: #f9f9f9; /* Light gray for alternate rows */
+}
+
+.table ul {
+    padding-left: 20px;
+    margin: 0;
+    list-style: disc;
+}
+
+/* Styling for Actions Column */
+.actions {
+    display: flex;
+    gap: 10px; /* Space between buttons */
+    flex-wrap: wrap; /* Ensures buttons stack on smaller screens */
+}
+
+/* Button Styling */
+.btn {
+    padding: 8px 12px;
+    border-radius: 5px;
+    font-size: 14px;
+    text-decoration: none;
+    display: inline-block;
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+}
+
+.btn-warning {
+    background-color: #ffcccb; /* Light pink for edit button */
+    color: #333;
+    border: none;
+}
+
+.btn-warning:hover {
+    background-color: #ff9999; /* Slightly darker pink on hover */
+}
+
+.btn-danger {
+    background-color: #ff8080; /* Medium pink for delete button */
+    color: white;
+    border: none;
+}
+
+.btn-danger:hover {
+    background-color: #ff4d4d; /* Darker pink on hover */
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+    h2 {
+        font-size: 28px;
+    }
+
+    .table th, .table td {
+        font-size: 12px;
+        padding: 8px;
+    }
+
+    .btn {
+        font-size: 12px;
+        padding: 6px 10px;
+    }
+}

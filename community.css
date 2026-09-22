@@ -1,0 +1,1065 @@
+/* General Body and Navbar Style */
+body {
+    font-family: 'Poppins', sans-serif; /* Clean, modern font for body */
+    background-color: #fff !important; /* Soft background for the page */
+    margin: 0;
+    padding: 0;
+}
+
+/* Header Section with Video */
+.header-video {
+position: relative;
+overflow: hidden;
+}
+
+.header-video video {
+width: 100%;
+height: 100vh; /* Full screen height */
+object-fit: cover;
+filter: brightness(50%) contrast(130%) saturate(120%); /* Enhance contrast, saturation, and darken */
+}
+
+.header-caption {
+position: absolute;
+top: 50%;
+left: 50%;
+transform: translate(-50%, -50%);
+color: #fff;
+text-align: center;
+padding: 20px 30px; /* Increase padding for better spacing */
+max-width: 80%; /* Slightly reduce the max-width to improve balance */
+background: rgba(0, 0, 0, 0.5); /* Darker semi-transparent background for better contrast */
+border-radius: 15px; /* Round the corners more for a modern look */
+box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5); /* Add shadow to the caption for better visibility */
+z-index: 1; /* Ensure the caption stays above the video */
+}
+
+.header-caption h1 {
+font-size: 4.5rem; /* Increase font size for better prominence */
+font-weight: 900; /* Make it boldest */
+letter-spacing: 2px; /* Increased spacing between letters for legibility */
+text-transform: uppercase;
+text-shadow: 5px 5px 15px rgba(0, 0, 0, 0.7); /* Stronger shadow for more emphasis */
+line-height: 1.2; /* Tighter line height for a more compact look */
+word-wrap: break-word; /* Ensure long text wraps properly */
+white-space: normal; /* Allow the text to wrap naturally */
+}
+
+@media (max-width: 1024px) {
+.header-caption h1 {
+font-size: 3.5rem; /* Slightly smaller font size for medium screens */
+}
+}
+
+@media (max-width: 768px) {
+.header-caption h1 {
+font-size: 2.8rem; /* Smaller font size for mobile screens */
+}
+.header-caption {
+max-width: 90%; /* Adjust the max-width for mobile devices */
+padding: 15px 20px; /* Reduce padding for smaller screens */
+}
+}
+
+/* Smooth Scroll and Transitions */
+html {
+scroll-behavior: smooth;
+}
+
+a {
+text-decoration: none;
+}
+
+a:hover {
+text-decoration: underline;
+color: #8e6c47; /* Lighter brown for hover effect */
+}
+
+.user-info {
+display: flex;
+align-items: center;
+padding: 10px 20px;
+margin: 20px 0;
+transition: transform 0.3s ease;
+}
+
+.user-info:hover {
+transform: translateY(-5px);  /* Slight hover effect */
+}
+
+.profile-img {
+width: 60px;
+height: 60px;
+border-radius: 50%;
+object-fit: cover;
+margin-right: 15px;
+}
+
+.username {
+font-size: 18px;
+font-weight: bold;
+color: #4e5b61;  /* A calm grayish-blue color */
+display: flex;
+align-items: center;
+gap: 8px;
+}
+
+.username i {
+font-size: 20px;
+color: #6c757d;
+}
+
+/* Button Styling */
+.shared-btn {
+background-color: #68c3a3; /* Calm greenish color */
+color: #fff;
+font-size: 16px;
+font-weight: bold;
+padding: 10px 20px;
+border: none;
+border-radius: 30px;
+cursor: pointer;
+transition: background-color 0.3s ease, transform 0.3s ease;
+margin-top: 15px;
+display: inline-flex;
+align-items: center;
+gap: 10px;
+}
+
+.shared-btn:hover {
+background-color: #50a88e;  /* Slightly darker green */
+transform: translateY(-3px); /* Hover effect */
+}
+
+.shared-btn i {
+font-size: 18px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+.user-info {
+flex-direction: column;
+align-items: center;
+}
+
+.username {
+font-size: 16px;
+text-align: center;
+}
+
+.shared-btn {
+width: 100%;
+font-size: 14px;
+padding: 12px 30px;
+margin-top: 20px;
+}
+}
+/* Header Video Styling */
+.header-video {
+position: relative;
+overflow: hidden;
+}
+
+.header-video video {
+width: 100%;
+height: 100vh; /* Full screen height */
+object-fit: cover;
+filter: brightness(100%) contrast(110%) saturate(120%); /* Maintain natural brightness, enhance contrast and saturation */
+}
+
+.header-caption {
+position: absolute;
+top: 50%;
+left: 50%;
+transform: translate(-50%, -50%);
+color: #fff;
+text-align: center;
+padding: 20px 30px; /* Increase padding for better spacing */
+max-width: 80%; /* Slightly reduce the max-width to improve balance */
+background: rgba(0, 0, 0, 0.3); /* Light semi-transparent background for readability */
+border-radius: 10px; /* Rounded corners for a modern look */
+z-index: 1; /* Ensure the caption stays above the video */
+}
+
+.header-caption h1 {
+font-size: 4.5rem; /* Larger font size for prominence */
+font-weight: 700; /* Keep font weight bold but not too heavy */
+letter-spacing: 2px; /* Increased letter spacing for legibility */
+text-transform: uppercase;
+text-shadow: 3px 3px 10px rgba(0, 0, 0, 0.4); /* Subtle text shadow for better contrast */
+line-height: 1.2; /* Adjust line height for clarity */
+}
+
+@media (max-width: 1024px) {
+.header-caption h1 {
+font-size: 3.5rem; /* Adjust font size for medium screens */
+}
+}
+
+@media (max-width: 768px) {
+.header-caption h1 {
+font-size: 2.8rem; /* Adjust font size for mobile screens */
+}
+.header-caption {
+max-width: 90%; /* Adjust the max-width for smaller screens */
+padding: 15px 20px; /* Reduce padding for mobile responsiveness */
+}
+}
+
+
+/* Cooking Tips Section */
+
+/* Add space between sections */
+.section {
+  margin-bottom: 30px; /* Adjust space between rows */
+}
+/* Culinary Tips Title */
+.cooking-tips-title {
+    font-size: 32px;
+    font-weight: 700;
+    color: #4e3629; /* Deep woody brown for the title */
+    text-transform: uppercase;
+    letter-spacing: 1.5px; /* Slight spacing for a refined, classic look */
+    text-align: center;
+    margin-bottom: 15px; /* Adds space below the title */
+    font-family: 'Georgia', serif; /* Elegant serif font for a refined touch */
+    position: relative;
+  }
+  
+  .cooking-tips-title i {
+    font-size: 24px;
+    color: #8e6e56; /* Lighter woody tone for the icon */
+    margin-left: 10px; /* Adds space between the title text and the icon */
+  }
+  
+  .cooking-tips-title::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 2px;
+    background-color: #8e6e56; /* Lighter woody underline */
+    margin: 10px auto 0; /* Center the underline beneath the title */
+  }
+  
+
+/* Tips Container - Grid Layout */
+.tips {
+display: grid;
+grid-template-columns: repeat(3, 1fr); /* Three cards per row */
+gap: 30px;
+margin-bottom: 20px; /* Adjust space between individual tip cards */
+}
+
+/* Tip Card Styling */
+.tip-card {
+background-color: #fff; /* White background */
+color: #4e3629; /* Woody brown text */
+padding: 25px;
+border-radius: 15px;
+box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+border: 1px solid #d6a77d; /* Light woody brown border */
+transition: transform 0.3s ease, box-shadow 0.3s ease;
+font-family: 'Arial', sans-serif;
+font-size: 16px;
+position: relative;
+margin-left: 10px;
+}
+
+.tip-card h4 {
+font-size: 20px;
+font-weight: bold;
+color: #4e3629; /* Woody brown text */
+margin-bottom: 15px;
+text-transform: capitalize;
+}
+
+.tip-card p {
+font-size: 15px;
+color: #5a4e45; /* Soft brown for text */
+line-height: 1.6;
+margin-bottom: 20px;
+}
+
+.tip-card:hover {
+transform: translateY(-5px); /* Slight hover effect */
+box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2); /* Increased shadow on hover */
+}
+
+/* Tip Image Styling */
+.tip-image {
+  width: 100%; /* Make it responsive within the card */
+  max-height: 250px; /* Limit height for consistency */
+  object-fit: cover; /* Ensures images maintain aspect ratio */
+  border-radius: 10px; /* Rounded corners for aesthetics */
+  margin-top: 15px; /* Space between text and image */
+  display: block; /* Ensures proper positioning */
+}
+
+/* Reactor Buttons */
+.reactors {
+display: flex;
+gap: 20px;
+margin-top: 15px;
+}
+
+.reactor {
+background-color: transparent;
+border: 2px solid #d6a77d; /* Light woody brown border */
+color: #d6a77d; /* Light woody brown text */
+font-size: 14px;
+font-weight: bold;
+padding: 8px 18px;
+border-radius: 30px;
+cursor: pointer;
+transition: background-color 0.3s ease, transform 0.3s ease;
+display: flex;
+align-items: center;
+gap: 5px;
+}
+
+.reactor:hover {
+background-color: #d6a77d; /* Light woody brown background */
+color: white; /* White text on hover */
+transform: scale(1.05);
+}
+
+/* Modal Styling */
+/* Modal Background */
+#comment-modal .modal {
+display: none; /* Hidden by default */
+position: fixed;
+z-index: 1; /* Sit on top */
+left: 0;
+top: 0;
+width: 100%;
+height: 100%;
+background-color: rgba(0, 0, 0, 0.4); /* Black with opacity */
+overflow: auto; /* Enable scroll if needed */
+animation: fadeIn 0.3s ease-in-out;
+}
+
+/* Modal Content */
+#comment-modal .modal-content {
+background-color: #fff;
+margin: 0;
+padding: 35px;
+width: 50%;
+max-width: 600px;
+border-radius: 15px;
+box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+position: fixed;
+top: 50%;
+left: 50%;
+transform: translate(-50%, -50%); /* Center the modal */
+animation: slideIn 0.5s ease-out;
+}
+
+/* Header */
+#comment-modal .modal-content h2 {
+font-size: 28px;
+font-weight: bold;
+color: #4e3629;
+margin-bottom: 20px;
+text-align: center;
+font-family: 'Arial', sans-serif;
+text-transform: capitalize;
+}
+
+/* Close Button */
+#comment-modal .close {
+color: #4e3629;
+font-size: 30px;
+font-weight: bold;
+position: absolute;
+top: 10px;
+right: 15px;
+cursor: pointer;
+}
+
+#comment-modal .close:hover,
+#comment-modal .close:focus {
+color: #e74c3c;
+text-decoration: none;
+cursor: pointer;
+}
+
+/* Textarea */
+#comment-modal textarea {
+width: 100%;
+height: 120px;
+padding: 15px;
+font-size: 16px;
+border: 1px solid #d6c0a1; /* Light woody brown border */
+border-radius: 10px;
+margin-bottom: 20px;
+resize: none;
+font-family: 'Arial', sans-serif;
+box-sizing: border-box;
+}
+
+/* Submit Button */
+#comment-modal .modal-content button {
+background-color: #d6a77d; /* Light woody brown color */
+color: white;
+font-size: 16px;
+padding: 12px 25px;
+border: none;
+border-radius: 30px;
+cursor: pointer;
+transition: background-color 0.2s ease, transform 0.2s ease;
+margin-top: 20px; /* Added space above the button */
+width: 100%; /* Make button full width */
+}
+
+#comment-modal .modal-content button:hover {
+background-color: #b37a5f; /* Darker woody brown on hover */
+transform: scale(1.05);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  #comment-modal .modal-content {
+width: 80%; /* Make modal width responsive on small screens */
+}
+
+#comment-modal .modal-content button {
+width: 100%; /* Make the button full width */
+}
+}
+
+/* Modal Animations */
+@keyframes fadeIn {
+0% {
+opacity: 0;
+}
+100% {
+opacity: 1;
+}
+}
+
+@keyframes slideIn {
+0% {
+transform: translate(-50%, -60%);
+}
+100% {
+transform: translate(-50%, -50%);
+}
+}
+
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+.tips {
+grid-template-columns: repeat(2, 1fr); /* Two cards per row on medium screens */
+}
+}
+
+@media (max-width: 768px) {
+.cooking-tips-title {
+font-size: 24px;
+text-align: center;
+gap: 10px;
+}
+
+.tips {
+grid-template-columns: 1fr; /* One card per row on small screens */
+}
+
+.tip-card {
+padding: 20px;
+}
+
+.modal-content {
+width: 80%;
+}
+}
+
+/* Fade In Animation */
+@keyframes fadeIn {
+0% {
+opacity: 0;
+transform: translateY(20px);
+}
+100% {
+opacity: 1;
+transform: translateY(0);
+}
+}
+
+
+/* Recipe Card Styling */
+.recipe-card {
+    background-color: #fff;
+    color: #4e3629;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    border: 1px solid #d6c0a1;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    font-family: 'Arial', sans-serif;
+    font-size: 16px;
+    position: relative;
+}
+
+.recipe-card h4 {
+    font-size: 22px;
+    font-weight: bold;
+    color: #4e3629;
+    margin-bottom: 15px;
+    text-transform: capitalize;
+}
+
+.recipe-card p {
+    font-size: 15px;
+    color: #5a4e45;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.recipe-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.2);
+}
+
+.recipe-card .btn-woody {
+    background-color: #d6a77d;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 30px;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    text-transform: capitalize;
+}
+
+.recipe-card .btn-woody:hover {
+    background-color: #a68460;
+    transform: scale(1.05);
+}
+
+/* Share Card Styling */
+.share-card {
+    background-color: #fff;
+    color: #4e3629;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    border: 1px solid #d6c0a1;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    font-family: 'Arial', sans-serif;
+    font-size: 16px;
+    position: relative;
+}
+
+.share-card h4 {
+    font-size: 18px;
+    font-weight: bold;
+    color: #4e3629;
+    margin-bottom: 10px;
+    text-transform: capitalize;
+}
+
+.share-card p {
+    font-size: 14px;
+    color: #5a4e45;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+.share-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 12px rgba(0, 0, 0, 0.15);
+}
+
+.share-card .btn-woody {
+    background-color: #d6a77d;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 30px;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    text-transform: capitalize;
+}
+
+.share-card .btn-woody:hover {
+    background-color: #a68460;
+    transform: scale(1.05);
+}
+
+.alert {
+    font-size: 14px;
+    padding: 10px;
+    background-color: #f2dede;
+    color: #a94442;
+    border-radius: 5px;
+}
+
+/* Set same width and height for both cards */
+.recipe-card, .share-card {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Make sure the content inside the card takes up the available space */
+.card-body {
+    flex-grow: 1;
+}
+
+/* Fix the size of the images to keep consistency */
+.recipe-card img, .share-card img {
+    width: 100%; /* Ensure images take up full width */
+    height: 200px; /* Adjust as necessary */
+    object-fit: cover;
+}
+
+/* Equalize the height of both cards */
+.col-md-3 {
+    display: flex;
+    justify-content: center;
+}
+
+/* Adjust card widths for 4 cards in a row */
+.card {
+    width: 100%;
+    height: 100%;
+}
+
+  
+
+/* Recipe Cards Container */
+.recipe-cards-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: flex-start;
+    padding: 20px;
+  }
+  
+  /* Featured Recipes Title */
+.recipes-section-title {
+    font-size: 36px;
+    font-weight: 700;
+    color: #4e3629; /* Deep woody brown for a natural, elegant touch */
+    text-transform: uppercase;
+    letter-spacing: 2px; /* Slight spacing for a more refined look */
+    text-align: center;
+    margin-top: 70px; /* Adds space below the title */
+    font-family: 'Georgia', serif; /* Elegant serif font for a more classic touch */
+    position: relative;
+  }
+  
+  .recipes-section-title::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 2px;
+    background-color: #8e6e56; /* Lighter woody tone for the underline */
+    margin: 10px auto 0; /* Center align the line below the title */
+  }
+
+  /* Individual Recipe Card */
+  .single-recipe-card {
+    display: flex;
+    flex-direction: column;
+    background-color: #fff;
+    border-radius: 12px; /* Slightly rounded corners */
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1); /* Softer shadow for a more gentle effect */
+    overflow: hidden;
+    width: 30%; /* Adjust the width for side-by-side layout */
+    margin-bottom: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .single-recipe-card:hover {
+    transform: translateY(-5px); /* Slight hover effect */
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.2); /* Darker shadow on hover */
+  }
+  
+  .recipe-image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-bottom: 2px solid #e5c6a0; /* Light woody border */
+  }
+  
+  .recipe-card-body {
+    padding: 20px;
+    font-family: 'Arial', sans-serif;
+    color: #5e4a3d; /* Woody brownish color */
+  }
+  
+  .user-details {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+  }
+  
+  .user-profile-link {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: #5e4a3d; /* Woody brownish color */
+  }
+  
+  .user-profile-pic {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    margin-right: 10px;
+  }
+  
+  .recipe-title {
+    font-size: 20px;
+    font-weight: 600;
+    color: #4e3629; /* Deeper woody color */
+    margin-bottom: 10px;
+    text-transform: capitalize; /* Ensure title is nicely formatted */
+  }
+  
+  .cuisine-details {
+    font-size: 14px;
+    color: #8e6e56; /* Lighter woody tone */
+    margin-bottom: 10px;
+  }
+  
+  .rating-details {
+    font-size: 14px;
+    margin-bottom: 15px;
+  }
+  
+  .stars-rating i {
+    font-size: 16px;
+    color: #f1c40f; /* Gold color for stars */
+  }
+  
+  .btn.btn-outline-woody {
+    padding: 8px 20px;
+    background-color: transparent;
+    border: 2px solid #8e6e56; /* Lighter woody color */
+    color: #8e6e56; /* Matching text color */
+    font-weight: bold;
+    text-transform: uppercase;
+    border-radius: 30px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+  
+  .btn.btn-outline-woody:hover {
+    background-color: #8e6e56;
+    color: white;
+  }
+  
+  /* Responsive Design */
+  @media (max-width: 768px) {
+    .single-recipe-card {
+      width: 48%; /* Two cards per row */
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .single-recipe-card {
+      width: 100%; /* One card per row on smaller screens */
+    }
+  }
+  
+
+
+
+/* Modal Content */
+#cookingTipsModal .modal-content, 
+#experienceModal .modal-content {
+  background-color: #fff;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  padding: 20px;
+  border-radius: 10px;
+  width: 80%;
+  max-width: 600px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  animation: slideUp 0.5s ease;
+}
+
+/* Close Button */
+#cookingTipsModal .close, 
+#experienceModal .close {
+  color: #aaa;
+  font-size: 28px;
+  font-weight: bold;
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+#cookingTipsModal .close:hover,
+#experienceModal .close:hover {
+  color: #555;
+}
+
+/* Header */
+#cookingTipsModal .modal-content h2, 
+#experienceModal .modal-content h2 {
+  font-size: 28px;
+  font-weight: bold;
+  color: #4e3629;
+  margin-bottom: 20px;
+  text-align: center;
+  font-family: 'Arial', sans-serif;
+  text-transform: capitalize;
+}
+
+/* Close Button */
+#comment-modal .close {
+  color: #4e3629;
+  font-size: 30px;
+  font-weight: bold;
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  cursor: pointer;
+}
+
+#comment-modal .close:hover,
+#comment-modal .close:focus {
+  color: #e74c3c;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+/* Textarea */
+#cookingTipsModal textarea, 
+#experienceModal textarea {
+  width: 100%;
+  height: 120px;
+  padding: 15px;
+  font-size: 16px;
+  border: 1px solid #d6c0a1; /* Light woody brown border */
+  border-radius: 10px;
+  margin-bottom: 20px;
+  resize: none;
+  font-family: 'Arial', sans-serif;
+  box-sizing: border-box;
+}
+
+/* Submit Button */
+#cookingTipsModal .modal-content button, 
+#experienceModal .modal-content button {
+  background-color: #d6a77d; /* Light woody brown color */
+  color: white;
+  font-size: 16px;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+  margin-top: 20px; /* Added space above the button */
+  width: 100%; /* Make button full width */
+}
+
+#cookingTipsModal .modal-content button:hover, 
+#experienceModal .modal-content button:hover {
+  background-color: #b37a5f; /* Darker woody brown on hover */
+  transform: scale(1.05);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  #cookingTipsModal .modal-content, 
+  #experienceModal .modal-content {
+    width: 80%; /* Make modal width responsive on small screens */
+  }
+
+  #cookingTipsModal .modal-content button, 
+  #experienceModal .modal-content button {
+    width: 100%; /* Make the button full width */
+  }
+}
+
+
+  /* See less see more  */
+
+  .see-toggle {
+    color: #007BFF;
+    cursor: pointer;
+    font-weight: bold;
+    margin-left: 5px;
+    display: inline-block;
+}
+
+/* Overall comments section styling */
+#comments-list {
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 20px;
+  font-family: 'Arial', sans-serif;
+}
+
+/* Individual comment styling */
+.comment {
+  display: flex;
+  align-items: flex-start; /* Align profile picture to the left */
+  margin-bottom: 20px;
+  padding: 10px;
+  transition: transform 0.2s ease; /* Add hover effect */
+}
+
+/* Hover effect for comment */
+.comment:hover {
+  transform: translateY(-5px); /* Slight lift on hover */
+}
+
+/* Profile picture styling */
+.profile-pic {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  margin-right: 15px; /* Space between the profile picture and comment text */
+  object-fit: cover; /* Ensure image doesn't stretch */
+}
+
+/* Username styling */
+.comment p strong {
+  font-size: 1.1em;
+  font-weight: 600;
+  color: #333; /* Dark gray color */
+  margin-right: 10px;
+}
+
+/* Comment text styling */
+.comment p {
+  font-size: 1em;
+  color: #555; /* Lighter gray for text */
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* Separator between comments (only bottom border) */
+.comment:not(:last-child) {
+  border-bottom: 1px solid #ddd; /* A subtle separator between comments */
+  padding-bottom: 10px;
+}
+
+/* Styling for the 'See More' / 'See Less' link */
+#toggle-experience {
+  color: #e91e63; /* Elegant pink color */
+  font-weight: bold;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+#toggle-experience:hover {
+  color: #d81b60; /* Darker pink on hover */
+}
+
+
+/* Overlay for Community Modal */
+.community-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s, visibility 0.3s;
+  z-index: 9999;
+}
+
+/* Show overlay when active */
+.community-overlay.show {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* Modal Box Style */
+.community-box {
+  background: #fff;
+  width: 90%;
+  max-width: 500px;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
+  transform: translateY(-20px);
+  opacity: 0;
+  transition: transform 0.3s, opacity 0.3s;
+}
+
+/* Show community box when overlay is visible */
+.community-overlay.show .community-box {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+/* Header Style */
+.community-header {
+  font-size: 22px;
+  font-weight: 600;
+  color: #d63384;
+  margin-bottom: 15px;
+}
+
+/* Body Style */
+.community-body {
+  font-size: 16px;
+  color: #555;
+  margin: 15px 0;
+}
+
+/* Footer with Buttons */
+.community-footer {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+/* Button Styles */
+.community-btn {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+  flex: 1;
+  margin: 0 5px;
+}
+
+/* Login Button */
+.btn-login {
+  background: #d63384;
+  color: white;
+}
+
+.btn-login:hover {
+  background: #b52b6f;
+}
+
+/* Register Button */
+.btn-register {
+  background: #4caf50;
+  color: white;
+}
+
+.btn-register:hover {
+  background: #3d8c40;
+}
+
+/* Close Button */
+#btnClose .btn-close {
+  background: #ffffff;
+  color: black;
+  padding: 8px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+
+

@@ -1,0 +1,434 @@
+/* General Body and Navbar Style */
+body {
+    font-family: 'Poppins', sans-serif; /* Clean, modern font for body */
+    background-color: #fff !important; /* Soft background for the page */
+    margin: 0;
+    padding: 0;
+}
+
+/* Header Section with Video */
+.header-video {
+position: relative;
+overflow: hidden;
+}
+
+.header-video video {
+width: 100%;
+height: 100vh; /* Full screen height */
+object-fit: cover;
+filter: brightness(50%) contrast(130%) saturate(120%); /* Enhance contrast, saturation, and darken */
+}
+
+.header-caption {
+position: absolute;
+top: 50%;
+left: 50%;
+transform: translate(-50%, -50%);
+color: #fff;
+text-align: center;
+padding: 20px 30px; /* Increase padding for better spacing */
+max-width: 80%; /* Slightly reduce the max-width to improve balance */
+background: rgba(0, 0, 0, 0.5); /* Darker semi-transparent background for better contrast */
+border-radius: 15px; /* Round the corners more for a modern look */
+box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5); /* Add shadow to the caption for better visibility */
+z-index: 1; /* Ensure the caption stays above the video */
+}
+
+.header-caption h1 {
+font-size: 4.5rem; /* Increase font size for better prominence */
+font-weight: 900; /* Make it boldest */
+letter-spacing: 2px; /* Increased spacing between letters for legibility */
+text-transform: uppercase;
+text-shadow: 5px 5px 15px rgba(0, 0, 0, 0.7); /* Stronger shadow for more emphasis */
+line-height: 1.2; /* Tighter line height for a more compact look */
+word-wrap: break-word; /* Ensure long text wraps properly */
+white-space: normal; /* Allow the text to wrap naturally */
+}
+
+@media (max-width: 1024px) {
+.header-caption h1 {
+font-size: 3.5rem; /* Slightly smaller font size for medium screens */
+}
+}
+
+@media (max-width: 768px) {
+.header-caption h1 {
+font-size: 2.8rem; /* Smaller font size for mobile screens */
+}
+.header-caption {
+max-width: 90%; /* Adjust the max-width for mobile devices */
+padding: 15px 20px; /* Reduce padding for smaller screens */
+}
+}
+
+/* Smooth Scroll and Transitions */
+html {
+scroll-behavior: smooth;
+}
+
+a {
+text-decoration: none;
+}
+
+a:hover {
+text-decoration: underline;
+color: #8e6c47; /* Lighter brown for hover effect */
+}
+
+.user-info {
+display: flex;
+align-items: center;
+padding: 10px 20px;
+margin: 20px 0;
+transition: transform 0.3s ease;
+}
+
+.user-info:hover {
+transform: translateY(-5px);  /* Slight hover effect */
+}
+
+.profile-img {
+width: 60px;
+height: 60px;
+border-radius: 50%;
+object-fit: cover;
+margin-right: 15px;
+}
+
+.username {
+font-size: 18px;
+font-weight: bold;
+color: #4e5b61;  /* A calm grayish-blue color */
+display: flex;
+align-items: center;
+gap: 8px;
+}
+
+.username i {
+font-size: 20px;
+color: #6c757d;
+}
+
+/* Button Styling */
+.shared-btn {
+background-color: #68c3a3; /* Calm greenish color */
+color: #fff;
+font-size: 16px;
+font-weight: bold;
+padding: 10px 20px;
+border: none;
+border-radius: 30px;
+cursor: pointer;
+transition: background-color 0.3s ease, transform 0.3s ease;
+margin-top: 15px;
+display: inline-flex;
+align-items: center;
+gap: 10px;
+}
+
+.shared-btn:hover {
+background-color: #50a88e;  /* Slightly darker green */
+transform: translateY(-3px); /* Hover effect */
+}
+
+.shared-btn i {
+font-size: 18px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+.user-info {
+flex-direction: column;
+align-items: center;
+}
+
+.username {
+font-size: 16px;
+text-align: center;
+}
+
+.shared-btn {
+width: 100%;
+font-size: 14px;
+padding: 12px 30px;
+margin-top: 20px;
+}
+}
+/* Header Video Styling */
+.header-video {
+position: relative;
+overflow: hidden;
+}
+
+.header-video video {
+width: 100%;
+height: 100vh; /* Full screen height */
+object-fit: cover;
+filter: brightness(100%) contrast(110%) saturate(120%); /* Maintain natural brightness, enhance contrast and saturation */
+}
+
+.header-caption {
+position: absolute;
+top: 50%;
+left: 50%;
+transform: translate(-50%, -50%);
+color: #fff;
+text-align: center;
+padding: 20px 30px; /* Increase padding for better spacing */
+max-width: 80%; /* Slightly reduce the max-width to improve balance */
+background: rgba(0, 0, 0, 0.3); /* Light semi-transparent background for readability */
+border-radius: 10px; /* Rounded corners for a modern look */
+z-index: 1; /* Ensure the caption stays above the video */
+}
+
+.header-caption h1 {
+font-size: 4.5rem; /* Larger font size for prominence */
+font-weight: 700; /* Keep font weight bold but not too heavy */
+letter-spacing: 2px; /* Increased letter spacing for legibility */
+text-transform: uppercase;
+text-shadow: 3px 3px 10px rgba(0, 0, 0, 0.4); /* Subtle text shadow for better contrast */
+line-height: 1.2; /* Adjust line height for clarity */
+}
+
+@media (max-width: 1024px) {
+.header-caption h1 {
+font-size: 3.5rem; /* Adjust font size for medium screens */
+}
+}
+
+@media (max-width: 768px) {
+.header-caption h1 {
+font-size: 2.8rem; /* Adjust font size for mobile screens */
+}
+.header-caption {
+max-width: 90%; /* Adjust the max-width for smaller screens */
+padding: 15px 20px; /* Reduce padding for mobile responsiveness */
+}
+}
+
+
+
+
+
+/* Title */
+.title {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 3rem;
+    color: #79582d;
+    font-weight: bold;
+}
+
+/* Section Titles */
+.section-title {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-top: 40px;
+    color: #79582d;
+    font-weight: 500;
+}
+
+/* Filter Button Styling */
+.classification-button {
+    background-color: #f5f5f5 !important; 
+    color: #79582d !important;
+    font-family: 'Poppins', sans-serif !important;
+    font-weight: 500 !important;
+    font-size: 1rem !important;
+    padding: 10px 20px !important;
+    border: 2px solid #79582d !important;
+    border-radius: 25px !important;
+    margin: 5px !important;
+    transition: all 0.3s ease !important;
+    cursor: pointer !important;
+}
+
+.classification-button:hover {
+    background-color: #79582d !important;
+    color: #fff !important;
+    border-color: #79582d !important;
+    transform: scale(1.05) !important;
+}
+
+
+.classification-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+
+/* Download Button Styling */
+.download-button {
+    display: inline-flex;
+    align-items: center;
+    background-color: #79582d; /* Dark brown background */
+    color: #fff; /* White text */
+    font-size: 1rem;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 500;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 25px; /* Rounded corners */
+    text-decoration: none; /* Remove underline */
+    transition: all 0.3s ease;
+    margin-top: 10px;
+}
+
+.download-button:hover {
+    background-color: #9c7a4e; /* Lighter brown on hover */
+    transform: scale(1.05); /* Slight scale on hover */
+}
+
+.download-button i {
+    margin-right: 8px; /* Space between icon and text */
+}
+
+/* Responsive Design for Buttons */
+@media (max-width: 768px) {
+    .classification-button {
+        font-size: 0.9rem;
+        padding: 8px 15px;
+    }
+
+    .download-button {
+        font-size: 0.9rem;
+        padding: 8px 15px;
+    }
+}
+
+
+/* Resource Cards Grid */
+.resources-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 30px;
+}
+
+/* Resource Card Base Styling */
+.resource-card {
+    width: 300px;
+    background-color: #fff;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    transition: all 0.3s ease-in-out;
+    opacity: 0;
+    transform: scale(0.9);
+    animation: fadeInUp 0.5s ease-in-out forwards;
+}
+
+@keyframes fadeInUp {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Resource Card Hover Effect */
+.resource-card:hover {
+    transform: translateY(-5px) scale(1.05);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Image Container */
+.card-image-container {
+    width: 100%;
+    height: 180px;
+    overflow: hidden;
+}
+
+.resource-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Content of Resource Cards */
+.resource-content {
+    padding: 15px;
+    text-align: center;
+}
+
+.resource-title {
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.resource-description {
+    font-size: 1rem;
+    color: #666;
+    margin-bottom: 15px;
+}
+
+/* Resource Card for Video Styling */
+.resource-card.video-card {
+    width: 300px;
+    background-color: #fff;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    transition: all 0.3s ease-in-out;
+    opacity: 0;
+    transform: scale(0.9);
+    animation: fadeInUp 0.5s ease-in-out forwards;
+}
+
+/* Video Container */
+.video-container {
+    width: 100%;
+    height: 200px; /* Adjusted height for a more compact look */
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.video-player {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Ensures the video covers the space without distortion */
+    border-radius: 10px;
+}
+
+/* Resource Card Hover Effect */
+.resource-card.video-card:hover {
+    transform: translateY(-5px) scale(1.05);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Responsive Video Styling */
+@media (max-width: 768px) {
+    .resource-card.video-card {
+        width: 90%;
+        margin-bottom: 20px;
+    }
+
+    .video-container {
+        height: 180px; /* Smaller height on mobile */
+    }
+}
+
+/* Download Button Icon */
+.download-button i {
+    margin-right: 10px;
+}
+
+/* Responsive Styling */
+@media (max-width: 768px) {
+    .resources-grid {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .resource-card {
+        width: 90%;
+        margin-bottom: 20px;
+    }
+}

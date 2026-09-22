@@ -1,0 +1,144 @@
+/* General form styling */
+.edit-recipe-card {
+    background-color: #fff; /* White background for a clean, bright look */
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+    max-width: 650px;
+    margin: 0 auto;
+    font-family: 'Roboto', sans-serif;
+    transition: all 0.3s ease-in-out; /* Smooth transition for hover/scroll effects */
+}
+
+/* Title styling */
+.card-title {
+    font-size: 34px;
+    color: #5e432e; /* Deep woody brown for title */
+    font-weight: 700;
+    margin-bottom: 25px;
+    letter-spacing: 1px;
+    transition: color 0.3s ease;
+}
+
+.card-title:hover {
+    color: #a27c4d; /* Change color on hover */
+}
+
+/* Form field labels */
+.form-group label {
+    font-size: 18px;
+    color: #5e432e;
+    margin-bottom: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    transition: color 0.3s ease;
+}
+
+.form-group label:hover {
+    color: #a27c4d; /* Change color on hover */
+}
+
+/* Input fields */
+.form-control {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 12px 18px;
+    font-size: 16px;
+    margin-bottom: 20px;
+    transition: border 0.3s ease, box-shadow 0.3s ease;
+    background-color: #f9f9f9; /* Light background for inputs */
+}
+
+/* Focus effect for input fields */
+.form-control:focus {
+    border-color: #a27c4d; /* Highlight border color */
+    box-shadow: 0 0 8px rgba(162, 124, 77, 0.6); /* Subtle glow effect */
+    outline: none;
+}
+
+/* Button styling */
+.btn-submit {
+    background-color: #a27c4d; /* Woody color for the button */
+    color: white;
+    padding: 14px 28px;
+    border: none;
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: 600;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    box-shadow: 0 4px 8px rgba(162, 124, 77, 0.15);
+}
+
+.btn-submit:hover {
+    background-color: #8d6336; /* Darker woody color on hover */
+    transform: translateY(-3px); /* Slight lift effect */
+}
+
+.btn-submit:active {
+    transform: translateY(1px); /* Button press effect */
+}
+
+/* Add Ingredient Button */
+.btn-outline-secondary {
+    font-size: 16px;
+    padding: 10px 18px;
+    border-radius: 8px;
+    border: 1px solid #a27c4d;
+    color: #a27c4d;
+    background-color: white;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease, transform 0.2s ease;
+}
+
+.btn-outline-secondary:hover {
+    background-color: #a27c4d;
+    color: white;
+    transform: scale(1.05); /* Slight scaling effect */
+}
+
+/* Ingredient input field */
+.ingredient-input {
+    margin-bottom: 15px;
+    font-size: 16px;
+}
+
+/* Styling for file input */
+.form-control[type="file"] {
+    border: none;
+    padding: 10px;
+    background-color: #f1f1f1;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+}
+
+.form-control[type="file"]:hover {
+    background-color: #e0e0e0; /* Subtle hover effect for file input */
+}
+
+/* Hover animation for the entire form */
+.edit-recipe-card:hover {
+    transform: scale(1.02); /* Slight zoom-in effect when the card is hovered */
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .edit-recipe-card {
+        padding: 30px;
+    }
+
+    .card-title {
+        font-size: 30px;
+    }
+
+    .form-control {
+        font-size: 15px;
+    }
+
+    .btn-submit {
+        font-size: 16px;
+        padding: 12px 24px;
+    }
+}
